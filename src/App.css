@@ -1,0 +1,121 @@
+.App {
+  text-align: center;
+}
+
+/* Above is css template from react */
+
+.welcome-main {
+  padding-top: 10%;
+  width: 100%;
+  height: 40px;
+  background-color: white;
+  text-align: center;
+  font-size: xx-large;
+  color: black;
+}
+
+.main-navbar-outer {
+  width: 100%;
+  background-color: rgb(190, 247, 173) !important;
+  border-bottom: 2px solid;
+  font-weight: 700;
+}
+
+.nav-item {
+  margin-left: 5%;
+  width: 175px;
+  text-align: center;
+  color: inherit;
+  text-decoration: none;
+}
+
+.nav-item-thin {
+  font-weight: 400;
+  margin-left: 10%;
+}
+
+.single-nav-item {
+  margin-top: 1%;
+}
+
+.list-header {
+  text-align: center;
+  margin: 2%;
+}
+
+.separate-btns-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.neutral-btn {
+  padding: 0 10% !important;
+  color: black !important;
+  background-color: rgb(229, 247, 173) !important;
+  border-color: black !important;
+  border-width: 2px !important;
+}
+
+.info-btn {
+  padding: 0 10% !important;
+  margin-right: 15% !important;
+  font-size: 12px !important;
+}
+
+.broad-btn {
+  padding: 1% 5% !important;
+}
+
+.delete-btn {
+  padding: 0 2% !important;
+  color: black !important;
+  background-color: rgb(248, 100, 100) !important;
+  border-color: black !important;
+  border-width: 2px !important;
+  font-size: 12px !important;
+}
+
+.not-clickable-part {
+  cursor: default;
+  pointer-events: none;
+}
+
+.btns-td {
+  padding: 0 !important;
+}
+
+/* SPINNER CSS */
+@keyframes spinner {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.load-spinner {
+  width: 40px;
+  height: 40px;
+  border: 5px solid rgb(190, 247, 173);
+  border-top: 5px solid #000000;
+  border-radius: 50%;
+  animation: spinner 1.5s linear infinite;
+}
+
+.spin-div {
+  margin-left: 50%;
+  margin-top: 10%;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer {
+  background-color: rgb(190, 247, 173) !important;
+  position: fixed;
+  bottom: 0;
+  padding: 10px 10px 0px 10px;
+  opacity: 0.8;
+  width: 100%;
+  height: 30px;
+  border-top: 2px solid;
+  text-align: center;
+  font-size: x-small;
+  color: black;
+}
