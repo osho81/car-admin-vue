@@ -1,33 +1,27 @@
 # car-admin-vue
 
-Vue 3 port of the car-admin-react project. All functionality is preserved.
+This is supposed to be similar to the car-admin-react but this is in vue.
+Both this car-admin-vue and the car-admin-react uses the same backend parts.
 
-## Tech stack
+# Requirements 
+- Node 16+
+- See [car-admin-react](https://github.com/osho81/car-rental-v100) readme.md for the neeed backend and keycloak. 
 
-| React (original)              | Vue (this project)              |
-|-------------------------------|---------------------------------|
-| React 18 + CRA                | Vue 3 + Vite                    |
-| React Router v6               | Vue Router v4                   |
-| @react-keycloak/web           | keycloak-js (direct, global)    |
-| react-bootstrap               | Bootstrap 5 (plain HTML/classes)|
-| @fortawesome/react-fontawesome| @fortawesome/vue-fontawesome    |
-| useState / useEffect          | data() / mounted() / watch      |
-| useNavigate                   | this.$router.push()             |
-| useParams                     | this.$route.params              |
-| useKeycloak()                 | this.$keycloak (global property)|
-
-## Setup
-
+# Install
+Only needed once, or when dependencies change (i.e. package.json is updated):
 ```bash
 npm install
-npm run dev
 ```
 
-App runs on http://localhost:3000
+# Run (development)
+```bash
+npm run dev
+```
+App runs on http://localhost:3000. 
+No build step needed — Vite serves the app directly with hot reload.
 
-## Notes
-
-- Keycloak config is in `src/main.js` (same settings as original `App.js`)
-- API base URLs are unchanged in `src/services/`
-- Bootstrap navbar dropdowns require Bootstrap JS — it is bundled via `bootstrap` npm package;
-  add `import 'bootstrap/dist/js/bootstrap.bundle.min.js'` to `main.js` if dropdowns don't open.
+# Build (production)
+Only needed when deploying. Outputs optimized static files to `dist/`:
+```bash
+npm run build
+```
